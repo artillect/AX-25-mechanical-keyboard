@@ -3188,7 +3188,7 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid faa214f8-0aea-402e-9e08-f987fe98066b)
   )
-  (label "Column 11" (at 180.34 162.56 0)
+  (label "Col 11" (at 180.34 162.56 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid fdd620d7-c4c7-4b23-9b13-10a45041d693)
   )
